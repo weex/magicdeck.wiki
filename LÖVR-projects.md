@@ -1,5 +1,7 @@
 This is a list of interesting projects using the [LÖVR](https://lovr.org) framework.
 
+https://github.com/bjornbytes/lovr
+
 https://github.com/jmiskovic/indeck
 
 https://github.com/jmiskovic/lite-lovr/
